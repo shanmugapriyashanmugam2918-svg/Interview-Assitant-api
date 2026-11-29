@@ -1,0 +1,20 @@
+Employees must protect confidential company and customer information.
+Passwords must be strong and changed when unauthorized access is suspected.
+Sensitive data must not be shared through personal email or messaging apps.
+Employees must follow least-privilege access principles.
+All production changes require appropriate approval before deployment.
+Personal devices used for work must have security updates installed.
+Security incidents must be reported immediately to the IT security team.
+Data must be retained only for the period required by law or company policy.
+Use of company resources must comply with applicable laws and regulations.
+Violations of this policy may result in disciplinary action.
+Employees receive 25 days of paid annual leave for each calendar year.
+Annual leave entitlement is credited in full at the start of the year.
+Employees with less than one year of service receive leave proportionally.
+Annual leave requests must be submitted at least seven days in advance.
+Unused annual leave may be carried forward for up to 30 days into the next year.
+Leave beyond the carry-forward limit may be forfeited with manager approval.
+Sick leave may be taken separately and does not reduce annual leave.
+Public holidays are in addition to the annual leave entitlement.
+The manager and HR must approve all annual leave requests.
+Leave balances can be checked through the employee self-service portal.
