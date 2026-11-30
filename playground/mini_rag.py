@@ -6,6 +6,13 @@ policy_path = Path(__file__).with_name("policy.txt")
 with policy_path.open("r", encoding="utf-8") as file:
     document = file.read()
 
+chunk_size = 100
+chunks = [document[i : i + chunk_size] for i in range(0, len(document), chunk_size)]
+
+print("the chunks", len(chunks))
+for index, chunk in enumerate(chunks):
+    print(f"\nChunk{index}")
+    print(chunk)
 client = chromadb.PersistentClient(path=str(Path(__file__).with_name("chroma_db")))
 
 
@@ -28,14 +35,6 @@ Context:
 Question:
 {question}
 """
-response = chat(
-    model="llama3.2",
-    messages=[
-        {
-            "role":"user",
-            "content": prompt
-        }
-    ]
-)
+response = chat(model="llama3.2", messages=[{"role": "user", "content": prompt}])
 
 print(response.message.content)
