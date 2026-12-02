@@ -19,13 +19,16 @@ client.delete_collection(name=collection_name)
 collection = client.get_or_create_collection(name=collection_name)
 
 for index, chunk in enumerate(chunks):
-   collection.upsert(ids=[f"chunk_{index}"], documents=[document])
-  
+    collection.upsert(ids=[f"chunk_{index}"], documents=[chunk])
+
+result = collection.get(ids=["chunk_5"], include=["documents"])
+print("chunk_5:", result["documents"][0])
 print("Document Added Successfully")
 print("Record Stored",collection.count())
-question = "More info about annual leaves?"
+question = "Security issues reported to which team?"
 results = collection.query(query_texts=[question], n_results=1)
 
+print(results)
 context = results["documents"][0][0]
 # print(f"The Results : {context}")
 
