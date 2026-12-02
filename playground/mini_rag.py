@@ -38,7 +38,7 @@ question = "How do I request cancellation, and when does it take effect?"
 results = collection.query(
     query_texts=[question],
     n_results=3,
-    where={"policy_type": "cancellation_policy"},
+    # where={"policy_type": "cancellation_policy"},
 )
 
 print(results)
